@@ -10,20 +10,20 @@
     "test": "node server/gameEngine.test.js"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.0.0 <23.0.0"
   },
   "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
     "canvas-confetti": "^1.9.3",
     "express": "^4.21.2",
     "lucide-react": "^0.469.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "socket.io": "^4.8.1",
-    "socket.io-client": "^4.8.1"
+    "socket.io-client": "^4.8.1",
+    "vite": "^6.0.11"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "^4.3.4",
-    "concurrently": "^9.1.2",
-    "vite": "^6.0.11"
+    "concurrently": "^9.1.2"
   }
 }
